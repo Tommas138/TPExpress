@@ -28,7 +28,7 @@ Node.js, Express, Prisma, PostgreSQL (Neon), JWT, bcrypt y Vercel.
 | `DELETE` | `/api/favorites/:id` | Quita un favorito |
 | `GET` | `/api/health` | Estado del servidor |
 
-Los favoritos y `/auth/me` necesitan el token en `Authorization: Bearer <token>`.
+Leer los ejercicios es público. Crear, modificar o eliminar ejercicios, los favoritos y `/auth/me` necesitan el token en `Authorization: Bearer <token>`.
 
 ## Instalación
 
